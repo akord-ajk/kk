@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kask &amp; Kork</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Kask &amp; Kork">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<script>
+  // The vault itself. Launches from the Home Screen icon (?go=1) jump straight there.
+  var APP = 'https://script.google.com/macros/s/AKfycbzy27Gxm_YZE44mid31VGFmS8rJ-dLa6Hl2bjCV57VG5OH5C87pqsO7tLNjJqq-pEQ/exec';
+  if (/[?&]go=1/.test(location.search)) { location.replace(APP); }
+  else { try { history.replaceState(null, '', '?go=1'); } catch (e) {} }
+</script>
+<style>
+  html,body{margin:0;background:#0B0B0C;color:#E8DCCB;font-family:Georgia,serif;text-align:center}
+  main{max-width:420px;margin:0 auto;padding:12vh 28px 40px}
+  img{width:150px;height:150px;border-radius:34px}
+  h1{color:#D08A5E;letter-spacing:.18em;font-weight:normal;font-size:24px;margin:26px 0 4px}
+  .sub{letter-spacing:.5em;font-size:11px;color:#9C8C78;margin-bottom:38px}
+  ol{text-align:left;line-height:1.7;font-size:16px;padding-left:22px;margin:0 0 34px}
+  a.btn{display:inline-block;border:1px solid #D08A5E;color:#D08A5E;text-decoration:none;padding:12px 26px;letter-spacing:.2em;font-size:13px;border-radius:999px}
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-512.png" alt="Kask &amp; Kork">
+  <h1>KASK &amp; KORK</h1>
+  <div class="sub">LIQUID ASSETS</div>
+  <ol>
+    <li>Tap <b>Share</b> (the square with the arrow).</li>
+    <li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+    <li>Open the vault from the new icon.</li>
+  </ol>
+  <a class="btn" href="https://script.google.com/macros/s/AKfycbzy27Gxm_YZE44mid31VGFmS8rJ-dLa6Hl2bjCV57VG5OH5C87pqsO7tLNjJqq-pEQ/exec">OPEN THE VAULT</a>
+</main>
+</body>
+</html>
